@@ -1,33 +1,33 @@
 # 👨‍💻 Shadab Khan
 
-### Senior Software Engineer — Machine Learning & AI | Python/Django | ERP | Embedded IoT
+### Senior Software Engineer — AI/ML, Full-Stack & Embedded | LLM, RAG & Agents · Python · JavaScript/TypeScript · PHP · STM32/ESP32
 
-Senior Software Engineer with 12+ years in production software (10+ in Python) and a core focus on **machine learning and AI**. I build models and the systems they run in: Django/Django REST and FastAPI services, PostgreSQL/Redis data layers, Odoo and custom ERP platforms, Docker CI/CD, and embedded/IoT hardware.
+Senior software engineer with 12+ years in production software (10+ in Python), working across AI/ML, full-stack and embedded systems. I build **LLM-powered features** and the systems they run in: Django/Django REST and FastAPI services, PostgreSQL/Redis data layers, Odoo and custom ERP platforms, Docker CI/CD, and embedded/IoT hardware.
 
-I currently work with **Link Infra Solutions Pvt. Ltd.**, where I built an **ML model that predicts the construction stage of school and university sites for BSEIDC** and took it from development through deployment on BSEIDC's own servers. I also lead development of the **BSEIDC AI-enabled ERP and infrastructure monitoring ecosystem** and the **BSMCL public portal, CMS, and ERP platform**.
+At **Link Infra Solutions Pvt. Ltd.** (Sep 2025 – Dec 2026) I took the **BSEIDC AI photo-verification service** to production: a vision-language model grades construction-site photos and checks contractor-reported progress against them, with grounding guardrails, tests and CI/CD. I was the primary contributor to the **BSEIDC AI-enabled ERP and infrastructure monitoring ecosystem** and developed the **BSMCL public portal, CMS, and ERP platform**.
 
-Earlier ML work spans healthcare imaging, property-investment recommendation, accounting anomaly detection, and AI-calibrated motion control. I'm currently completing a **Machine Learning & Agentic AI certification from DeepLearning.AI**.
+Earlier AI/ML work spans healthcare imaging, property-investment recommendations and accounting anomaly detection. Outside work I built **[Datasheet Agent](https://github.com/shkhan922/datasheet-agent)**, an open RAG agent with a router model I fine-tuned. I'm currently completing a **Machine Learning & Agentic AI certification from DeepLearning.AI**.
 
 ---
 
-## 🔭 Current Work
+## 🔭 Recent Work: Link Infra Solutions (2025–2026)
 
-### Construction-Stage Prediction Model (BSEIDC)
+### AI Construction Photo Verification (BSEIDC IDMS)
 
-- Machine-learning model that predicts the construction stage of school and university sites under BSEIDC, supporting progress monitoring across its statewide construction portfolio.
-- Worked on model development and its deployment on BSEIDC's own servers, so inference runs inside the client's government infrastructure.
+- Site photos attached to monitoring reports go through a Celery task to a FastAPI microservice that calls a vision-language model (Qwen2.5-VL) in JSON mode: construction phase with confidence, quality and compliance scores, defects, safety issues and a reported-vs-visual progress check.
+- Added an evidence-grounding guardrail (non-construction photos are rejected with zero scores; project context cannot leak into fabricated results), tests on both services and a GitHub Actions production deploy.
 
 ### BSEIDC AI-Enabled ERP & Infrastructure Monitoring
 
-- Developing production workflows across tendering, project execution, measurements, finance, employee management, CMS, and executive MIS reporting.
-- Building with **Next.js, TypeScript, Django REST Framework, PostgreSQL, Redis/Celery, Docker, GitHub Actions, and Linux**.
-- Designing role-scoped access, audit-oriented workflows, operational dashboards, and AI-assisted monitoring capabilities.
-- Running controlled legacy-data migrations using verified backups, dry-run reports, fingerprint-gated applies, and post-deployment audits.
+- Developed production workflows across tendering, project execution, measurements, finance, employee management, CMS, and executive MIS reporting.
+- Built with **Next.js, TypeScript, Django REST Framework, PostgreSQL, Redis/Celery, Docker, GitHub Actions, and Linux**.
+- Designed role-scoped access, audit-oriented workflows, operational dashboards, and AI-assisted monitoring capabilities.
+- Ran controlled legacy-data migrations using verified backups, dry-run reports, fingerprint-gated applies, and post-deployment audits.
 
 ### BSMCL Portal, CMS & ERP Platform
 
-- Developing a secure digital platform for Bihar State Mining Corporation covering public information, tenders, auctions, reports, CMS administration, and future ERP workflows.
-- Supporting security hardening, deployment, production documentation, and State Data Centre readiness.
+- Developed a secure digital platform for Bihar State Mining Corporation covering public information, tenders, auctions, reports, CMS administration, and future ERP workflows.
+- Supported security hardening, deployment, production documentation, and State Data Centre readiness.
 
 ---
 
@@ -36,10 +36,10 @@ Earlier ML work spans healthcare imaging, property-investment recommendation, ac
 ### **Machine Learning & AI**
 - **Languages & Libraries:** Python, PyTorch, NumPy/SciPy, pandas, scikit-learn
 - **Modelling:** Model development, training and evaluation; predictive models, anomaly detection, recommendation systems
-- **Deployment:** Packaging and serving models on client-owned, on-premise servers alongside Django services
+- **Deployment:** FastAPI AI microservices with Celery workers, Docker and GitHub Actions
 
 ### **Frontend Development**
-- **Core Technologies:** React.js, Next.js, TypeScript, JavaScript (ES6+)
+- **Core Technologies:** React.js, Next.js, Vue.js, TypeScript, JavaScript (ES6+)
 - **Mobile Development:** Flutter, React Native
 - **Styling & UI:** CSS3, SASS, Tailwind CSS, Bootstrap, Material-UI
 - **State Management:** Redux, Context API, Zustand, Recoil
@@ -168,9 +168,7 @@ Earlier ML work spans healthcare imaging, property-investment recommendation, ac
 
 ## 🛠️ What I'm Currently Building
 
-- **Applied ML:** Construction-stage prediction for BSEIDC school and university sites, deployed on client servers
-- **Government ERP & Monitoring:** BSEIDC tendering, infrastructure execution, finance, employee management, and MIS workflows
-- **Mining Digital Platform:** BSMCL public portal, secure CMS, tenders, auctions, and ERP foundations
+- **[Datasheet Agent](https://github.com/shkhan922/datasheet-agent):** RAG over embedded datasheets with a router model I fine-tuned, LangGraph human-in-the-loop and an MCP server
 - **Connected Edge Systems:** Raspberry Pi cellular connectivity, systemd recovery tooling, remote diagnostics, and GNSS capability checks
 - **Embedded Hardware:** STM32/Quectel VoLTE gateway bring-up and Teensy-based real-time sensing/audio systems
 
